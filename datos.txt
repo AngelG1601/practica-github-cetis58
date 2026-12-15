@@ -1,0 +1,11 @@
+Nombre: [Tu nombre completo]
+Grupo: [Tu grupo]
+Especialidad: [Tu especialidad]
+Plantel: CETis No. 58
+
+Importancia de GitHub:
+GitHub es una plataforma en la nube que sirve para guardar proyectos,
+controlar las versiones del código y trabajar en equipo sin perder ni
+sobrescribir el trabajo de otros. Es importante porque permite tener
+respaldo de los archivos, publicar páginas web y construir un portafolio
+profesional visible para cualquier persona.
